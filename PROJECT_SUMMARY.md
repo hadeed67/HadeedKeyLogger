@@ -57,11 +57,3 @@ Your `Hkeylogger-release` folder contains everything needed for GitHub!
 
 ---
 
-## 🚀 Ready to Upload!
-
-Everything is prepared and ready for GitHub. Just follow the instructions in `README_GITHUB_SETUP.md`!
-
----
-
-**Status**: ✅ READY FOR GITHUB
-
