@@ -1,0 +1,40 @@
+🔐 Advanced keylogger with modern dark-themed GUI | Real-time keystroke monitoring | Application tracking | Stealth mode | Educational purposes only
+
+---
+
+GitHub Repository Description (for repository settings):
+
+Advanced keylogger application with a modern dark-themed GUI interface. Features real-time keystroke monitoring, application tracking, statistics dashboard, search/filter capabilities, and stealth mode. Built with Python and tkinter. Includes standalone executable support.
+
+Key Features:
+✨ Real-time keystroke capture
+📊 Application usage statistics  
+🔍 Search and filter logs
+💾 Export functionality
+🔒 Stealth mode (educational)
+🎨 Dark Batman Arkham theme
+
+⚠️ EDUCATIONAL USE ONLY - Always ensure proper authorization before use.
+
+---
+
+Suggested GitHub Topics:
+keylogger
+python
+tkinter
+monitoring
+educational
+windows
+keyboard
+logging
+gui
+dark-theme
+cybersecurity
+pynput
+system-monitoring
+
+---
+
+Suggested Repository Description (short):
+Advanced keylogger with GUI - Real-time keystroke monitoring, application tracking, and stealth mode. Educational purposes only.
+
